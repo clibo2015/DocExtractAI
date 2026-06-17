@@ -1,6 +1,10 @@
+import os
+from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-import os
+
+# Load environment variables from .env file
+load_dotenv()
 
 def create_app():
     app = FastAPI(title="DocExtract AI API")
