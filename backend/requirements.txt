@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+easyocr
+pdf2image
+pillow
+opencv-python-headless
+pydantic[email]
+python-multipart
+passlib[bcrypt]
+bcrypt==3.2.2
+python-jose[cryptography]
